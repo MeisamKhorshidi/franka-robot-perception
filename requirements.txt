@@ -1,0 +1,6 @@
+numpy==2.3.5
+mujoco==4.2.0
+mujoco-menagerie==2026.12.0
+matplotlib==3.10.8
+pillow==13.0.0
+scipy==1.17.0

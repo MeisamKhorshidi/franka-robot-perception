@@ -1,0 +1,4 @@
+observation,valid_pixels,workspace_points,segmented_points,top_points,max_reprojection_error_px
+before,305126,73164,977,340,2.6583786356054036e-05
+after,305126,72651,864,260,2.3962349282051065e-05
+shifted,305126,73164,991,356,2.6583786356054036e-05
